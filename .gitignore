@@ -1,0 +1,37 @@
+# Environment variables & secrets (keeps your API keys safe)
+.env
+.env.*
+!.env.example
+
+# Virtual environments (including uv's default .venv)
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Testing & linter caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
